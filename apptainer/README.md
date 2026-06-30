@@ -43,6 +43,12 @@ See also: <https://docs.hpc.ugent.be/Linux/apptainer/>
    mv $APPTAINER_TMPDIR/gpaw-cpu.sif .
    ```
 
+   If you encounter issues with the build, there are a few things to check:
+
+   - Use a different temporary directory with more permissions or space.
+   - Reduce the parallellism of squashfs: `export APPTAINER_MKSQUASHFS_PROCS=2`
+   - Double check the architecture level.
+
 1. Clean up the temporary directory:
 
    ```bash

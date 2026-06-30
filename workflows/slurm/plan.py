@@ -2,16 +2,14 @@
 # SPDX-FileCopyrightText: © 2026 Toon Verstraelen <Toon.Verstraelen@UGent.be>
 # SPDX-License-Identifier: CC0-1.0
 
-from stepup.core.api import copy, mkdir, runsh, static
+from stepup.core.api import copy, run, static
 from stepup.queue.api import sbatch
 
 static("../../apptainer/", "../../apptainer/gpaw-cpu.sif", "static/", "static/slurmjob.sh")
-mkdir("output")
 
 
 def plan_gpaw_job(cid):
-    mkdir(f"output/{cid}")
-    runsh(
+    run(
         f"curl https://www.crystallography.net/cod/{cid}.cif -o output/{cid}/structure.cif",
         out=f"output/{cid}/structure.cif",
     )
