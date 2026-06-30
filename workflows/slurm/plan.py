@@ -5,7 +5,7 @@
 from stepup.core.api import copy, run, static
 from stepup.queue.api import sbatch
 
-static("../../apptainer/", "../../apptainer/gpaw-cpu.sif", "static/", "static/slurmjob.sh")
+static("../../apptainer/gpaw-cpu.sif", "static/slurmjob.sh")
 
 
 def plan_gpaw_job(cid):
