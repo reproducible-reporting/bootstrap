@@ -50,7 +50,7 @@ and create a virtual environment in the `.venv` directory.
 
 ### Working in the StepUp environment
 
-Before you can run `stepup boot` or use other packages,
+Before you can run `stepup build` (or `sb`) or use other packages,
 it is recommended to activate the environment.
 
 #### Using a subshell
@@ -83,11 +83,12 @@ This can be combined with other modules and does not require a subshell.
 
 #### Example workflow
 
-The [`workflows/matplotlib/`](workflows/matplotlib/) contains an example workflow that only needs the StepUp environment to run:
+The [`workflows/matplotlib/`](workflows/matplotlib/) directory
+contains an example workflow that only needs the StepUp environment to run:
 
 ```bash
 cd workflows/matplotlib/
-stepup boot
+sb
 ```
 
 #### Adding more environment variables
