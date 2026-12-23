@@ -18,7 +18,7 @@ for cid in CIDS:
     run(
         "apptainer exec -e ../../../apptainer/gpaw-cpu.sif gpaw run "
         f"{cid}.cif --parameters xc=PBE,mode=fd",
-        inp=f"{cid}.cif",
+        inp=[f"{cid}.cif", "../../../apptainer/gpaw-cpu.sif"],
         out=f"{cid}.txt",
         workdir="output",
     )

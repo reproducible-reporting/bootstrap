@@ -152,15 +152,15 @@ See [`apptainer/`](apptainer/) for instructions on how to build and use the cont
 
 ### Using a container in a StepUp workflow
 
-You can simply use StepUp's `runsh` command to run a command in a container.
+You can simply use StepUp's `run()` function to run a command in a container.
 For example, a minimal `plan.py` file like this will work:
 
 ```python
 #!/usr/bin/env python3
-from stepup.core.api import runsh, static
+from stepup.core.api import run, static
 
-static("apptainer/", "apptainer/gpaw-cpu.sif")
-runsh(
+static("apptainer/gpaw-cpu.sif")
+run(
     "apptainer exec apptainer/gpaw-cpu.sif somecommand",
     inp=["apptainer/gpaw-cpu.sif", ...],
     out=[...],

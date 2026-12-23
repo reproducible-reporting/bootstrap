@@ -10,7 +10,7 @@ This is a simple example of a workflow downloading CIF files from the Crystallog
 You can execute the workflow as follows:
 
 ```bash
-stepup boot
+stepup build
 ```
 
 Note that the CIF downloads are not always successful, so you may have to run the workflow a few times before it completes successfully.
