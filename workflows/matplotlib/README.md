@@ -1,5 +1,5 @@
 <!--
-SPDX-FileCopyrightText: © 2026 Toon Verstraelen <Toon.Verstraelen@UGent.be>
+SPDX-FileCopyrightText: 2026 Toon Verstraelen <Toon.Verstraelen@UGent.be>
 SPDX-License-Identifier: CC0-1.0
 -->
 
